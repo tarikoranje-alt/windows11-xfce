@@ -1,0 +1,47 @@
+[Icon Theme]
+Name=Windows 11 (GNOME)
+Comment=Windows 11 görünümü
+Inherits=Adwaita,AdwaitaLegacy,hicolor
+Directories=scalable/places,scalable/mimetypes,scalable/devices,scalable/apps,symbolic/status,renkli
+
+[scalable/places]
+Context=Places
+Size=128
+MinSize=8
+MaxSize=512
+Type=Scalable
+
+[scalable/mimetypes]
+Context=MimeTypes
+Size=128
+MinSize=8
+MaxSize=512
+Type=Scalable
+
+[scalable/devices]
+Context=Devices
+Size=128
+MinSize=8
+MaxSize=512
+Type=Scalable
+
+[scalable/apps]
+Context=Applications
+Size=128
+MinSize=8
+MaxSize=512
+Type=Scalable
+
+[symbolic/status]
+Context=Status
+Size=16
+MinSize=8
+MaxSize=512
+Type=Scalable
+
+[renkli]
+Context=Applications
+Size=64
+MinSize=8
+MaxSize=512
+Type=Scalable

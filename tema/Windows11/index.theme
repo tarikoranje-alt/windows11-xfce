@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=X-GNOME-Metatheme
+Name=Windows11
+Encoding=UTF-8
+
+[X-GNOME-Metatheme]
+GtkTheme=Windows11
+MetacityTheme=Windows11

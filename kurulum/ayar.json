@@ -1,0 +1,3 @@
+{"ad": "Xfce", "paket": "Windows11-Xfce", "surum": ["xfce4-panel", "--version"], "en_az": [4, 16], "dil_sonra": false,
+ "kurulu": "$VERI/windows11-xfce/win11.py", "resim": "arka/win-masaustu-3b.jpg",
+ "icerik": ["win11.py", "ayar.py", "dil.txt", "simge", "arka", "tema", "ikon", "ses", "yazi"]}

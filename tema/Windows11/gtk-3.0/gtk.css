@@ -1,0 +1,63 @@
+@import url("resource:///org/gtk/libgtk/theme/Adwaita/gtk-contained.css");
+/* Windows 11 renkleri: Adwaita'nın üstüne */
+@define-color theme_bg_color #f3f3f3;
+@define-color theme_fg_color #1a1a1a;
+@define-color theme_base_color #ffffff;
+@define-color theme_text_color #1a1a1a;
+@define-color theme_selected_bg_color #005fb8;
+@define-color theme_selected_fg_color #ffffff;
+@define-color borders #e3e3e3;
+window, dialog, messagedialog, .background { background-color: #f3f3f3; color: #1a1a1a; }
+headerbar, .titlebar { background: #f3f3f3; color: #1a1a1a; border-color: #e3e3e3; box-shadow: none; min-height: 40px; }
+menubar, toolbar, .primary-toolbar, .location-bar, notebook > header, statusbar, .inline-toolbar, searchbar > revealer > box { background: #f3f3f3; border-color: #e3e3e3; box-shadow: none; }
+menubar > menuitem:hover { background-color: #e9e9e9; color: #1a1a1a; border-radius: 4px; box-shadow: none; }
+.view, iconview, treeview.view, textview text, .content-view { background-color: #ffffff; color: #1a1a1a; }
+treeview.view header button { background: #ffffff; border-color: #e3e3e3; }
+.sidebar, placessidebar, stacksidebar, .nemo-window .sidebar .view, .nemo-window .sidebar { background-color: #eeeeee; border-color: #e3e3e3; }
+button { background: #fdfdfd; color: #1a1a1a; border: 1px solid #e3e3e3; border-radius: 4px; box-shadow: none; text-shadow: none; -gtk-icon-shadow: none; }
+button:hover { background: #e9e9e9; }
+button:active, button:checked { background: #e9e9e9; border-color: #c8c8c8; }
+button.flat, toolbar button, headerbar button, .titlebar button, button.toggle.flat { background: none; border-color: transparent; }
+button.flat:hover, toolbar button:hover, headerbar button:hover, button.flat:checked, toolbar button:checked { background: #e9e9e9; }
+button.suggested-action { background: #005fb8; color: #ffffff; border-color: #005fb8; }
+button.suggested-action:hover { background: alpha(#005fb8, 0.88); }
+entry, spinbutton, combobox button { background: #fdfdfd; color: #1a1a1a; border: 1px solid #e3e3e3; border-radius: 4px; box-shadow: none; }
+entry:focus, spinbutton:focus { border-color: #e3e3e3; box-shadow: inset 0 -2px #005fb8; }
+menu, .menu, .context-menu { background-color: #fdfdfd; color: #1a1a1a; border: 1px solid #e3e3e3; border-radius: 8px; padding: 4px; }
+menu menuitem, .menu menuitem { padding: 6px 10px; border-radius: 4px; }
+menu menuitem:hover, .menu menuitem:hover { background-color: #e9e9e9; color: #1a1a1a; }
+popover, popover.background { background-color: #fdfdfd; border: 1px solid #e3e3e3; border-radius: 8px; }
+switch { border-radius: 10px; min-width: 40px; background: transparent; border: 1px solid #8a8a8a; }
+switch slider { background: #8a8a8a; border-radius: 10px; min-width: 14px; min-height: 14px; margin: 2px; border: none; box-shadow: none; }
+switch:checked { background: #005fb8; border-color: #005fb8; }
+switch:checked slider { background: #ffffff; }
+scale trough highlight, progressbar progress { background: #005fb8; border-color: #005fb8; }
+scale slider { background: #fdfdfd; border: 5px solid #005fb8; box-shadow: 0 0 0 1px #e3e3e3; }
+checkbutton check:checked, radiobutton radio:checked, checkbutton check:indeterminate { background: #005fb8; color: #ffffff; border-color: #005fb8; }
+.view:selected, .view selection, treeview.view:selected, iconview:selected, row:selected, .sidebar row:selected, placessidebar row:selected { background-color: alpha(#005fb8, 0.22); color: #1a1a1a; }
+textview text selection, entry selection, label selection { background-color: #005fb8; color: #ffffff; }
+row { border-radius: 4px; }
+frame > border, .frame { border-color: #e3e3e3; }
+.nemo-desktop .view:selected { background-color: alpha(#005fb8, 0.35); }
+.location-bar, .path-bar button { border-radius: 4px; }
+scrollbar { background: transparent; border: none; }
+scrollbar slider { background: #8a8a8a; border-radius: 4px; min-width: 6px; }
+tooltip *, tooltip label { background: none; color: #1a1a1a; text-shadow: none; }
+tooltip, tooltip.background { background-color: #fdfdfd; color: #1a1a1a; border: 1px solid #e3e3e3; border-radius: 4px; }
+infobar > revealer > box { background: #e9e9e9; color: #1a1a1a; }
+/* Xfce'ye özgü parçalar */
+.xfce4-panel.background, .xfce4-panel { background-color: #e9edf5; color: #1a1a1a; border: none; }
+.xfce4-panel button { background: none; border: none; box-shadow: none; border-radius: 4px; padding: 0 6px; margin: 4px 1px; color: #1a1a1a; }
+.xfce4-panel button:hover, .xfce4-panel button:checked { background-color: rgba(255,255,255,0.75); }
+.xfce4-panel .tasklist button { padding: 0 9px; border-bottom: 3px solid transparent; }
+.xfce4-panel .tasklist button:checked { border-bottom-color: #005fb8; }
+.xfce4-panel #clock-button { padding: 0 8px; font-size: 12px; }
+.xfce4-panel #showdesktop-button { padding: 0; margin: 0; min-width: 8px; opacity: 0; }
+.xfce4-panel #showdesktop-button:hover { opacity: 1; }
+#XfceNotifyWindow { background-color: #fdfdfd; color: #1a1a1a; border: 1px solid #e3e3e3; border-radius: 8px; padding: 12px 14px; }
+#XfceNotifyWindow label#summary { font-weight: 600; }
+#XfceNotifyWindow button { padding: 5px 12px; }
+XfdesktopIconView.view { background: transparent; color: #ffffff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9); border-radius: 4px; }
+XfdesktopIconView.view:active, XfdesktopIconView.view:selected { background-color: alpha(#005fb8, 0.35); }
+.thunar .sidebar .view, .thunar .standard-view .view { background-color: #ffffff; }
+.thunar .sidebar .view { background-color: #eeeeee; }

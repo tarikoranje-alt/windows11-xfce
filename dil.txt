@@ -1,0 +1,55 @@
+ dk| min| Min.| min| min| min| min
+Ara|Search|Suchen|Zoeken|Rechercher|Buscar|Procurar
+Artır|More|Mehr|Meer|Plus|Más|Mais
+Ayarlar|Settings|Einstellungen|Instellingen|Paramètres|Configuración|Definições
+Aygıt bilgileri|Device information|Geräteinformationen|Apparaatgegevens|Informations sur l’appareil|Información del dispositivo|Informações do dispositivo
+Azalt|Less|Weniger|Minder|Moins|Menos|Menos
+Ağ bağlantıları|Network connections|Netzwerkverbindungen|Netwerkverbindingen|Connexions réseau|Conexiones de red|Ligações de rede
+Ağ güvenlik anahtarı|Network security key|Netzwerksicherheitsschlüssel|Netwerkbeveiligingssleutel|Clé de sécurité réseau|Clave de seguridad de red|Chave de segurança de rede
+Bağlan|Connect|Verbinden|Verbinden|Connecter|Conectar|Ligar
+Bağlanıyor…|Connecting…|Verbindung wird hergestellt…|Verbinden…|Connexion…|Conectando…|A ligar…
+Bağlı|Connected|Verbunden|Verbonden|Connecté|Conectado|Ligado
+Başlangıç'a sabitle|Pin to Start|An „Start“ anheften|Aan Start vastmaken|Épingler à Démarrer|Anclar a Inicio|Afixar em Iniciar
+Başlangıç'tan kaldır|Unpin from Start|Von „Start“ lösen|Van Start losmaken|Détacher de Démarrer|Desanclar de Inicio|Desafixar de Iniciar
+Başlat|Start|Start|Start|Démarrer|Inicio|Iniciar
+Belgeler|Documents|Dokumente|Documenten|Documents|Documentos|Documentos
+Bitir|End|Beenden|Stoppen|Terminer|Finalizar|Terminar
+Bu ağa bağlanılamadı. Parolayı denetleyip yeniden dene.|Can't connect to this network. Check the password and try again.|Keine Verbindung mit diesem Netzwerk. Prüfe das Kennwort und versuche es erneut.|Kan geen verbinding maken met dit netwerk. Controleer het wachtwoord en probeer het opnieuw.|Impossible de se connecter à ce réseau. Vérifiez le mot de passe et réessayez.|No se puede conectar a esta red. Comprueba la contraseña e inténtalo de nuevo.|Não é possível ligar a esta rede. Verifica a palavra-passe e tenta novamente.
+Daha fazla Wi-Fi ayarı|More Wi-Fi settings|Weitere WLAN-Einstellungen|Meer wifi-instellingen|Plus de paramètres Wi-Fi|Más opciones de Wi-Fi|Mais definições de Wi-Fi
+Dengeli|Balanced|Ausbalanciert|Gebalanceerd|Équilibré|Equilibrado|Equilibrado
+Disk yönetimi|Disk management|Datenträgerverwaltung|Schijfbeheer|Gestion des disques|Administración de discos|Gestão de discos
+Dosya Gezgini|File Explorer|Explorer|Verkenner|Explorateur de fichiers|Explorador de archivos|Explorador de Ficheiros
+Ekran alıntısı|Screenshot|Bildschirmfoto|Schermopname|Capture d’écran|Captura de pantalla|Captura de ecrã
+En iyi eşleşme|Best match|Höchste Übereinstimmung|Beste overeenkomst|Meilleur résultat|Mejor coincidencia|Melhor correspondência
+Geri|Back|Zurück|Vorige|Retour|Atrás|Anterior
+Görev Yöneticisi|Task Manager|Task-Manager|Taakbeheer|Gestionnaire des tâches|Administrador de tareas|Gestor de Tarefas
+Güç modu|Power mode|Energiemodus|Energiemodus|Mode d'alimentation|Modo de energía|Modo de energia
+Güç seçenekleri|Power options|Energieoptionen|Energiebeheer|Options d’alimentation|Opciones de energía|Opções de energia
+Güç tasarrufu|Power saver|Energiesparmodus|Energiebesparing|Économie d’énergie|Ahorro de energía|Poupança de energia
+Hızlı Ayarlar|Quick settings|Schnelleinstellungen|Snelle instellingen|Paramètres rapides|Configuración rápida|Definições rápidas
+Kapat|Shut down|Herunterfahren|Afsluiten|Arrêter|Apagar|Encerrar
+Kapat veya oturumu kapat|Shut down or sign out|Herunterfahren oder abmelden|Afsluiten of afmelden|Arrêter ou se déconnecter|Apagar o cerrar sesión|Encerrar ou terminar sessão
+Kilitle|Lock|Sperren|Vergrendelen|Verrouiller|Bloquear|Bloquear
+Koyu tema|Dark mode|Dunkler Modus|Donkere modus|Mode sombre|Modo oscuro|Modo escuro
+Kullandıkça son açtıklarınız ve yeni uygulamalarınız burada görünür.|The more you use your device, the more your recent files and apps will show here.|Je mehr du dein Gerät nutzt, desto mehr letzte Dateien und Apps erscheinen hier.|Hoe meer je je apparaat gebruikt, hoe meer recente bestanden en apps hier verschijnen.|Plus vous utilisez votre appareil, plus vos fichiers et applications récents apparaîtront ici.|Cuanto más uses el dispositivo, más archivos y aplicaciones recientes aparecerán aquí.|Quanto mais usar o dispositivo, mais ficheiros e aplicações recentes aparecerão aqui.
+Odak oturumu bitti|Focus session finished|Fokussitzung beendet|Focussessie afgelopen|Session de concentration terminée|Sesión de concentración terminada|Sessão de foco terminada
+Odaklan|Focus|Fokus|Focus|Se concentrer|Concentrarse|Foco
+Oturumu kapat|Sign out|Abmelden|Afmelden|Se déconnecter|Cerrar sesión|Terminar sessão
+Rahatsız etmeyin|Do not disturb|Nicht stören|Niet storen|Ne pas déranger|No molestar|Não incomodar
+Sabitlenmiş|Pinned|Angeheftet|Vastgemaakt|Épinglé|Anclado|Afixado
+Ses|Sound|Sound|Geluid|Son|Sonido|Som
+Ses karıştırıcı|Volume mixer|Lautstärkemixer|Volumemixer|Mélangeur de volume|Mezclador de volumen|Misturador de volume
+Ses çalan uygulama yok|No app is playing sound|Keine App gibt Ton wieder|Geen app speelt geluid af|Aucune application ne produit de son|Ninguna aplicación reproduce sonido|Nenhuma aplicação está a reproduzir som
+Sonuç bulunamadı|No results found|Keine Ergebnisse gefunden|Geen resultaten gevonden|Aucun résultat|No se encontraron resultados|Nenhum resultado encontrado
+Terminal|Terminal|Terminal|Terminal|Terminal|Terminal|Terminal
+Tümü|All|Alle|Alle|Toutes|Todas|Todas
+Uygulama|App|App|App|Application|Aplicación|Aplicação
+Uygulama, ayar ve belge arayın|Search for apps, settings and documents|Nach Apps, Einstellungen und Dokumenten suchen|Apps, instellingen en documenten zoeken|Rechercher des applications, paramètres et documents|Buscar aplicaciones, configuración y documentos|Procurar aplicações, definições e documentos
+Uygulamalar|Apps|Apps|Apps|Applications|Aplicaciones|Aplicações
+Uyku|Sleep|Energie sparen|Slaapstand|Mettre en veille|Suspender|Suspender
+Yeniden başlat|Restart|Neu starten|Opnieuw opstarten|Redémarrer|Reiniciar|Reiniciar
+Yüklü uygulamalar|Installed apps|Installierte Apps|Geïnstalleerde apps|Applications installées|Aplicaciones instaladas|Aplicações instaladas
+Yüksek performans|High performance|Höchstleistung|Hoge prestaties|Performances élevées|Alto rendimiento|Alto desempenho
+Çalıştır|Run|Ausführen|Uitvoeren|Exécuter|Ejecutar|Executar
+Çıkış aygıtı|Output device|Ausgabegerät|Uitvoerapparaat|Périphérique de sortie|Dispositivo de salida|Dispositivo de saída
+Önerilen|Recommended|Empfohlen|Aanbevolen|Nos recommandations|Recomendado|Recomendado
